@@ -31,8 +31,11 @@ from torch.nn import functional as F
 from torch.utils.data import DataLoader, TensorDataset
 
 
-OUT = ROOT / "outputs" / "mnist_paper_fcvae_radon"
+OUT = Path.cwd() / "OUTPUT"
 OUT.mkdir(parents=True, exist_ok=True)
+MNIST_DIR = ROOT / "data" / "mnist" / "raw"
+TORCHVISION_MNIST_ROOT = ROOT / "data" / "torchvision"
+VAE_CHECKPOINT_DIR = ROOT / "work" / "checkpoints"
 MNIST_DIR = ROOT / "data" / "mnist" / "raw"
 TORCHVISION_MNIST_ROOT = ROOT / "data" / "torchvision"
 VAE_CHECKPOINT_DIR = ROOT / "work" / "checkpoints"
